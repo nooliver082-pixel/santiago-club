@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101827">
+<title>باشگاه سانتیاگو برنابئو</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
+:root{--bg:#0b1220;--panel:#131f32;--panel2:#1a2940;--gold:#e8bd58;--gold2:#ffdc83;--text:#f4f6fb;--muted:#aab6c8;--line:#2b3a51;--green:#42c58a;--red:#ff7272}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0%,#1d3150 0,transparent 35%),var(--bg);color:var(--text);font-family:'Vazirmatn',Tahoma,sans-serif;min-height:100vh}
+header{padding:22px 6%;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;background:#0b1220dd;position:sticky;top:0;z-index:5;backdrop-filter:blur(12px)}
+.brand{display:flex;align-items:center;gap:13px}.crest{width:54px;height:54px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:26px;font-weight:900;background:linear-gradient(145deg,#263a57,#101827)}
+.brand h1{font-size:clamp(17px,3vw,24px);margin:0}.brand p{margin:3px 0 0;color:var(--muted);font-size:12px}
+nav{display:flex;gap:8px;flex-wrap:wrap}button,.btn{font:inherit;border:0;border-radius:12px;padding:10px 16px;cursor:pointer;background:var(--gold);color:#1a2230;font-weight:800;transition:.2s}button:hover,.btn:hover{transform:translateY(-1px);background:var(--gold2)}button.secondary{background:#26364d;color:var(--text);border:1px solid var(--line)}button.danger{background:#582d39;color:#ffd9df}
+main{width:min(1120px,92%);margin:34px auto 70px}.hero{padding:42px 25px;border:1px solid #6b5934;border-radius:24px;background:linear-gradient(120deg,#1b2b42,#111b2b 65%,#30291d);text-align:center;position:relative;overflow:hidden}.hero:after{content:"⚽";position:absolute;font-size:150px;opacity:.06;left:5%;top:-20px}.eyebrow{color:var(--gold);font-weight:800;letter-spacing:1px}.hero h2{font-size:clamp(27px,5vw,43px);margin:10px 0}.hero p{color:var(--muted);margin:8px 0}.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:22px}.card{background:linear-gradient(145deg,var(--panel),#101a2a);border:1px solid var(--line);border-radius:18px;padding:21px}.card h3{margin:0 0 12px;color:var(--gold2)}.card p{color:var(--muted);line-height:1.9;margin:6px 0}.section-title{margin:32px 0 14px;font-size:22px}.stat{font-size:32px;font-weight:900;color:var(--gold);margin:5px 0}.muted{color:var(--muted)}.hidden{display:none!important}
+.panel{max-width:800px;margin:26px auto;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px}.panel h2{margin-top:0}.field{margin:14px 0}.field label{display:block;color:var(--muted);margin-bottom:7px;font-size:14px}.field input[type="text"],.field input[type="number"],.field input[type="password"],.field select,.field textarea{width:100%;padding:12px 13px;border-radius:11px;border:1px solid var(--line);background:#0b1525;color:var(--text);font:inherit;outline:none}.field input:focus,.field select:focus{border-color:var(--gold)}.notice{padding:12px 14px;border-radius:12px;background:#302a1d;color:#f5d992;border:1px solid #65532e;font-size:13px;line-height:1.8;margin:14px 0}.success{color:var(--green)}.error{color:var(--red)}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:520px}th,td{text-align:right;padding:12px;border-bottom:1px solid var(--line)}th{color:var(--gold2);font-size:13px}td{color:#e5eaf2}.member-row{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line)}.member-row:last-child{border:0}.pill{font-size:12px;color:var(--gold2);background:#40351f;padding:4px 9px;border-radius:30px}
+footer{border-top:1px solid var(--line);padding:26px 6%;color:var(--muted);text-align:center;line-height:2;font-size:13px}.footer-strong{color:var(--gold2)}.small{font-size:12px;color:var(--muted)}
+.tabs{display:flex;gap:10px;margin-bottom:20px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:10px}.tabs button{background:#1a2940;color:var(--muted);border:1px solid var(--line);padding:8px 15px;font-size:14px}.tabs button.active{background:var(--gold);color:#1a2230}
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fill, minmax(150px, 1fr));gap:15px;margin-top:15px}.gallery-grid img{width:100%;height:150px;object-fit:cover;border-radius:12px;border:1px solid var(--line);transition:transform 0.2s}.gallery-grid img:hover{transform:scale(1.05)}
+.notice-board{background:linear-gradient(90deg, #40351f, #2b2415);border-right:5px solid var(--gold);padding:15px 20px;border-radius:10px;margin-bottom:20px;color:var(--gold2);font-weight:bold;display:flex;align-items:center;gap:10px}
+.trophy-banner{background:linear-gradient(90deg, #42c58a, #1b5c3e);color:white;padding:10px;border-radius:10px;margin-top:10px;text-align:center;font-weight:bold;display:flex;justify-content:center;align-items:center;gap:10px;animation:pulse 2s infinite}
+@keyframes pulse{0%{transform:scale(1)}50%{transform:scale(1.02)}100%{transform:scale(1)}}
+.contact-banner{background:#1a2940; color:var(--text); padding:10px; text-align:center; border-bottom:2px solid var(--gold); font-weight:bold; font-size:14px; letter-spacing:1px;}
+.checbox-field{display:flex; align-items:center; gap:10px; margin-top:15px;}
+.checbox-field input{width:20px; height:20px; cursor:pointer;}
+.checbox-field label{margin:0; cursor:pointer; color:var(--text);}
+.team-box{background:#0b1525; border:1px solid var(--line); padding:15px; border-radius:12px;}
+.team-box h4{color:var(--gold); margin-top:0; border-bottom:1px solid var(--line); padding-bottom:8px;}
+.checkbox-grid{display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:10px;}
+.trash-card{background:linear-gradient(145deg, #1e293b, #0f172a); border-right:4px solid var(--red); padding:12px 15px; border-radius:10px; margin-bottom:10px;}
+.trash-card b{color:var(--gold2); font-size:15px;}
+.trash-card p{margin:5px 0 0; color:#e2e8f0; font-size:14px;}
+
+.countdown-container{display:flex; justify-content:center; gap:15px; margin-top:20px; flex-wrap:wrap;}
+.countdown-box{background:#0b1525; border:1px solid var(--gold); border-radius:12px; padding:10px 20px; text-align:center; min-width:80px;}
+.countdown-box span{display:block; font-size:24px; font-weight:900; color:var(--gold);}
+.countdown-box small{color:var(--muted); font-size:12px;}
+
+.floating-btn{position:fixed; bottom:20px; right:20px; background:var(--green); color:white; border-radius:50px; padding:12px 20px; display:flex; align-items:center; gap:10px; font-weight:bold; font-size:16px; text-decoration:none; box-shadow:0 4px 15px rgba(66,197,138,0.4); z-index:100; transition:transform 0.2s;}
+.floating-btn:hover{transform:scale(1.05); background:#3ba875;}
+
+.chart-container{display:flex; align-items:flex-end; gap:8px; height:120px; margin-top:20px; border-bottom:2px solid var(--line); padding-bottom:5px;}
+.chart-bar{flex:1; background:var(--gold); border-radius:4px 4px 0 0; position:relative; min-height:2px; transition:height 0.3s;}
+.chart-bar:hover{background:var(--gold2);}
+.chart-bar span{position:absolute; top:-20px; left:50%; transform:translateX(-50%); font-size:11px; color:var(--gold2); font-weight:bold;}
+.chart-label{text-align:center; font-size:10px; color:var(--muted); margin-top:5px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+
+#gameArea { width: 100%; max-width: 400px; height: 180px; margin: 0 auto; border: 4px solid white; border-bottom: none; position: relative; background: #2e7d32; border-radius: 10px 10px 0 0; overflow: hidden; }
+#movingBall { width: 40px; height: 40px; background: white; border-radius: 50%; position: absolute; top: 70px; left: 50px; cursor: pointer; display: flex; justify-content: center; align-items: center; font-size: 24px; user-select: none; transition: left 0.02s linear; box-shadow: 0 4px 10px rgba(0,0,0,0.5); }
+
+@media(max-width:600px){header{padding:15px 4%}.brand{width:100%}nav{width:100%}nav button{flex:1;padding:9px 7px;font-size:13px}.hero{padding:30px 16px}.panel{padding:18px}.checkbox-grid{grid-template-columns:1fr;}.countdown-box{min-width:60px; padding:8px 10px;}.countdown-box span{font-size:18px;}}
+</style>
+<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-database.js"></script>
+</head>
+<body>
+<div class="contact-banner">
+   📞 راه ارتباط با مدیریت باشگاه: <a href="tel:09139666618" style="color:var(--gold); text-decoration:none; font-size:16px;">۰۹۱۳۹۶۶۶۶۱۸</a>
+</div>
+
+<header>
+ <div class="brand"><div class="crest">⚽</div><div><h1>باشگاه سانتیاگو برنابئو</h1><p>با مدیریت نصرالله فرامرزیان · تأسیس ۱۴۰۱</p></div></div>
+ <nav>
+   <button class="secondary" onclick="showHome()">صفحه اصلی</button>
+   <button class="secondary" onclick="showTeamMatchesLogin()">مسابقات تیم</button>
+   <button class="secondary" onclick="showLogin('admin')">ورود مدیر</button>
+   <button onclick="showLogin('member')">ورود اعضا</button>
+ </nav>
+</header>
+
+<main>
+<section id="home">
+ <div class="hero">
+   <div class="eyebrow">SANTIAGO BERNABÉU CLUB</div>
+   <h2>به خانواده فوتبالی ما خوش آمدید</h2>
+   <p>باشگاه سانتیاگو برنابئو</p>
+   <p>با مدیریت نصرالله فرامرزیان · تأسیس سال ۱۴۰۱</p>
+   
+   <div style="margin-top: 30px; border-top: 1px solid #6b5934; padding-top: 20px;">
+      <h3 style="color: var(--gold2); margin-bottom: 10px;">⏱️ زمان باقی‌مانده تا بازی سه‌شنبه (ساعت ۶:۱۵)</h3>
+      <div class="countdown-container" id="countdown">
+         <div class="countdown-box"><span id="days">۰</span><small>روز</small></div>
+         <div class="countdown-box"><span id="hours">۰</span><small>ساعت</small></div>
+         <div class="countdown-box"><span id="minutes">۰</span><small>دقیقه</small></div>
+         <div class="countdown-box"><span id="seconds">۰</span><small>ثانیه</small></div>
+      </div>
+   </div>
+
+   <div class="actions"><button onclick="showLogin('member')">ورود اعضا</button><button class="secondary" onclick="showLogin('admin')">ورود مدیر</button></div>
+ </div>
+ 
+ <div id="publicNotice" class="notice-board hidden">📢 <span id="publicNoticeText"></span></div>
+
+ <h2 class="section-title">🎮 بازی پنالتی (سرگرمی)</h2>
+ <div class="card" style="text-align:center; position:relative;">
+   <div id="gameArea">
+     <div id="movingBall" onclick="scoreGoal()">⚽</div>
+   </div>
+   <div style="display:flex; justify-content:space-between; max-width:400px; margin: 15px auto 0; align-items:center;">
+      <span style="font-size:16px;">گل‌های شما: <b id="gameScore" style="color:var(--gold); font-size:20px;">۰</b></span>
+      <button onclick="startGame()" style="padding: 8px 15px; font-size:13px; background:var(--gold); color:#000;">شروع مجدد</button>
+   </div>
+   <p class="small" style="color:var(--muted); margin-top:10px;">روی توپ کلیک کن تا گل بزنی! هرچی بیشتر گل بزنی، توپ سریع‌تر میشه.</p>
+ </div>
+
+ <h2 class="section-title">🧠 آنالیزگری هوشمند باشگاه</h2>
+ <div class="card" style="text-align:center; background: linear-gradient(145deg, #1a2940, #0b1525); border: 1px solid #4f46e5;">
+   <p style="font-size: 15px; color: var(--text); margin-bottom: 15px;">می‌خوای بدونی تیمت چقدر شانس برد داره یا بهترین بازیکنت کیه؟</p>
+   <p class="muted small" style="margin-bottom: 20px;">با کلیک روی دکمه زیر، آمار باشگاهت کپی میشه و به هوش مصنوعی DeepSeek منتقل میشی تا یک آنالیز حرفه‌ای و باحال برات بنویسه!</p>
+   <button onclick="analyzeWithAI()" style="background: #4f46e5; color: white; padding: 12px 24px; font-size: 16px; border-radius: 12px; font-weight: bold; box-shadow: 0 4px 15px rgba(79,70,229,0.4); border: none; cursor: pointer;">
+      🚀 آنالیز با هوش مصنوعی (DeepSeek)
+   </button>
+   <p id="aiStatus" class="small" style="margin-top: 15px;"></p>
+ </div>
+
+ <h2 class="section-title">⭐ رأی‌گیری بهترین بازیکن هفته</h2>
+ <div class="card">
+   <div class="grid">
+     <div class="field">
+       <label>بهترین بازیکن از نظر شما کیست؟</label>
+       <select id="votePlayerSelect"></select>
+     </div>
+   </div>
+   <button onclick="submitVote()">ثبت رأی</button>
+   <p id="voteStatus" class="small"></p>
+   <div id="voteResults" style="margin-top: 15px;"></div>
+ </div>
+
+ <h2 class="section-title">🔥 کری خوانی بازیکنان</h2>
+ <div class="card">
+   <div class="grid">
+     <div class="field"><label>اسم شما</label><input id="trashName" placeholder="اسمت رو بنویس..."></div>
+     <div class="field">
+       <label>کری خوانی (یک خط)</label>
+       <input id="trashMsg" maxlength="80" placeholder="مثلاً: این هفته تیم ما رو زمین می‌ندازیم!">
+     </div>
+   </div>
+   <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+     <button onclick="submitTrashTalk()">ارسال کری</button>
+     <button onclick="generateSmartTrash()" class="secondary" style="border-color: var(--gold); color: var(--gold);">🤖 کری هوشمند</button>
+   </div>
+   <p id="trashStatus" class="small"></p>
+   <div id="publicTrashList" style="margin-top: 20px; max-height: 300px; overflow-y: auto;"></div>
+ </div>
+
+ <div class="grid" style="margin-top: 22px;">
+   <div class="card team-box">
+     <h4>🟢 تیم ۱</h4>
+     <p style="font-weight:bold; color:var(--gold2);">کاپیتان: <span id="publicCaptain1">تعیین نشده</span></p>
+     <p style="line-height:2;" id="publicTeam1List">هنوز بازیکنی انتخاب نشده است.</p>
+   </div>
+   <div class="card team-box">
+     <h4>🔴 تیم ۲</h4>
+     <p style="font-weight:bold; color:var(--gold2);">کاپیتان: <span id="publicCaptain2">تعیین نشده</span></p>
+     <p style="line-height:2;" id="publicTeam2List">هنوز بازیکنی انتخاب نشده است.</p>
+   </div>
+ </div>
+
+ <h2 class="section-title">نتایج مسابقات سه‌شنبه‌ها</h2>
+ <div class="card table-wrap">
+   <table><thead><tr><th>تاریخ</th><th>نتیجه</th><th>آقای گل</th><th>کاپیتان برنده</th></tr></thead><tbody id="publicMatchesTable"><tr><td colspan="4" class="muted">هنوز نتیجه‌ای ثبت نشده است.</td></tr></tbody></table>
+ </div>
+
+ <h2 class="section-title">گالری تصاویر باشگاه</h2>
+ <div class="card"><div id="publicGallery" class="gallery-grid"><p class="muted">هنوز عکسی آپلود نشده است.</p></div></div>
+
+ <h2 class="section-title">درباره باشگاه</h2>
+ <div class="grid">
+  <article class="card"><h3>⚽ قوانین باشگاه</h3><p>۱. بی‌ادبی و توهین ممنوع است.</p><p>۲. دعوا و درگیری ممنوع است.</p><p>۳. وقت‌تلف‌کردن و برهم‌زدن نظم ممنوع است.</p><p>۴. هرگونه تخلف می‌تواند باعث محرومیت یا اخراج از سالن شود.</p><p>۵. رأس ساعت ۶:۱۵ حضور داشته باشید؛ تأخیر به معنی عدم شرکت در تیم‌کشی همان جلسه است.</p><p>۶. احترام به همه اعضا و مسئولان الزامی است.</p><p>۷. رعایت ادب در گفتار و رفتار ضروری است.</p><p>۸. به وسایل سالن و اموال دیگران آسیب نزنید.</p><p>۹. تصمیم داور و مسئول برگزاری را محترم بشمارید.</p><p>۱۰. رعایت نکات ایمنی و گرم‌کردن پیش از بازی فراموش نشود.</p><p>۱۱. در حفظ نظافت سالن همکاری کنید.</p><p>۱۲. حضور و غیاب و برنامه بازی‌ها را پیگیری کنید.</p></article>
+  <article class="card"><h3>🏟️ کارکنان و مدیریت</h3><p>باشگاه سانتیاگو با مدیریت نصرالله فرامزیان فعالیت می‌کند. با زحمات ایشان، این مجموعه بزرگ و فامیلی شکل گرفته است.</p><p><b>مدیر باشگاه:</b> نصرالله فرامرزیان</p><p><b>مدیر رسانه‌ای و فرهنگی:</b> سلمان فرامرزیان</p><p><b>نشانی:</b> گز برخوار، جنب امام‌زاده شاه نعمت‌الله، سالن ورزشی شهدای گز برخوار</p></article>
+ </div>
+</section>
+
+<section id="teamMatchesSection" class="panel hidden">
+ <button class="secondary" onclick="showHome()">← بازگشت به صفحه اصلی</button>
+ <h2>🏆 مسابقات تیم</h2>
+ 
+ <div id="teamCodeBox">
+    <p class="muted" style="margin-bottom:15px;">برای ورود به این بخش، لطفاً کد اختصاصی مسابقات را وارد کنید.</p>
+    <div class="field"><input id="teamCode" type="password" placeholder="کد اختصاصی مسابقات..."></div>
+    <button onclick="verifyTeamCode()">ورود</button>
+    <p id="teamCodeMsg" class="small"></p>
+ </div>
+
+ <div id="teamContentBox" class="hidden">
+    <div id="teamAdminPanel" class="card hidden" style="border-color: var(--gold);">
+        <h3>ویرایش متن مسابقات (فقط مدیر)</h3>
+        <div class="field"><textarea id="teamMatchesInput" rows="6" placeholder="متن مربوط به مسابقات را اینجا بنویسید..."></textarea></div>
+        <button onclick="saveTeamMatches()">ذخیره تغییرات</button>
+        <p id="teamSaveMsg" class="small"></p>
+    </div>
+    
+    <div class="card">
+        <h3>اطلاعات مسابقات</h3>
+        <div id="teamMatchesDisplay" style="white-space: pre-wrap; line-height: 2; font-size: 15px; color: var(--text);"></div>
+    </div>
+ </div>
+</section>
+
+<section id="login" class="panel hidden">
+ <button class="secondary" onclick="showHome()">← بازگشت</button><h2 id="loginTitle">ورود</h2><div id="memberChoose" class="field hidden"><label>نام عضو</label><select id="memberName"></select></div>
+ <div class="field"><label>کد ورود</label><input id="loginCode" type="password" placeholder="کد ورود را وارد کنید" autocomplete="off"></div>
+ <button onclick="login()">ورود به پنل</button><p id="loginMsg" class="small"></p>
+</section>
+
+<section id="adminPanel" class="hidden">
+ <div class="card"><div class="member-row"><div><h2 style="margin:0">پنل مدیریت</h2><span class="muted small">مدیریت آمار، مسابقات و رسانه‌ها</span></div><button class="danger" onclick="logout()">خروج</button></div></div>
+ 
+ <div class="tabs">
+   <button id="tab-stats" class="active" onclick="switchAdminTab('stats')">آمار و شهریه</button>
+   <button id="tab-matches" onclick="switchAdminTab('matches')">ثبت مسابقات</button>
+   <button id="tab-media" onclick="switchAdminTab('media')">اعلانات و عکس</button>
+   <button id="tab-teams" onclick="switchAdminTab('teams')">چیدمان تیم‌ها</button>
+   <button id="tab-votes" onclick="switchAdminTab('votes')">نتایج رأی‌گیری</button>
+   <button id="tab-messages" onclick="switchAdminTab('messages')">پیام‌ها</button>
+   <button id="tab-anonymous" onclick="switchAdminTab('anonymous')">انتقادات ناشناس</button>
+   <button id="tab-trash" onclick="switchAdminTab('trash')">مدیریت کری‌ها</button>
+   <button id="tab-registrations" onclick="switchAdminTab('registrations')">ثبت‌نام‌ها</button>
+ </div>
+
+ <div id="adminTab-stats" class="admin-tab-content">
+   <div class="card">
+     <h3>ثبت و ویرایش آمار بازیکن</h3>
+     <div class="grid">
+       <div class="field"><label>انتخاب عضو</label><select id="editMember"></select></div>
+       <div class="field"><label>تعداد گل</label><input id="editGoals" type="number" min="0" value="0"></div>
+       <div class="field"><label>تعداد برد</label><input id="editWins" type="number" min="0" value="0"></div>
+       <div class="field"><label>تعداد باخت</label><input id="editLosses" type="number" min="0" value="0"></div>
+       <div class="field"><label>نمره متریکال</label><input id="editMetric" type="number" min="0" value="0" step="0.1"></div>
+     </div>
+     <div class="checbox-field">
+       <input type="checkbox" id="editTuition">
+       <label for="editTuition">شهریه این عضو پرداخت شده است ✅</label>
+     </div>
+     <div class="field" style="margin-top:20px;"><label>یادداشت مدیر (اختیاری)</label><input id="editNote" maxlength="160" placeholder="مثلاً آمار به‌روزرسانی شد"></div>
+     <button onclick="saveStats()">ذخیره آمار و شهریه</button><p id="saveMsg" class="small"></p>
+   </div>
+   <h2 class="section-title">فهرست اعضا و آمار</h2>
+   <div class="card table-wrap">
+     <table>
+       <thead><tr><th>نام عضو</th><th>گل</th><th>برد</th><th>باخت</th><th>متریکال</th><th>وضعیت شهریه</th></tr></thead>
+       <tbody id="adminTable"></tbody>
+     </table>
+   </div>
+ </div>
+
+ <div id="adminTab-matches" class="admin-tab-content hidden">
+   <div class="card">
+     <h3>ثبت نتیجه مسابقه جدید</h3>
+     <div class="grid">
+       <div class="field"><label>تاریخ (مثلاً ۱۴۰۳/۰۸/۱۵)</label><input id="matchDate" placeholder="تاریخ بازی"></div>
+       <div class="field"><label>نتیجه بازی</label><input id="matchResult" placeholder="مثلاً ۳ - ۲"></div>
+       <div class="field"><label>آقای گل این بازی</label><input id="matchTopScorer" placeholder="نام بازیکن"></div>
+       <div class="field"><label>کاپیتان برنده</label><input id="matchWinningCaptain" placeholder="نام کاپیتان"></div>
+     </div>
+     <button onclick="saveMatch()">ثبت مسابقه</button><p id="matchMsg" class="small"></p>
+   </div>
+ </div>
+
+ <div id="adminTab-media" class="admin-tab-content hidden">
+   <div class="card">
+     <h3>ارسال اعلان به اعضا</h3>
+     <div class="field"><label>متن اعلان</label><textarea id="adminNoticeInput" rows="3" placeholder="متن خود را بنویسید..."></textarea></div>
+     <button onclick="saveNotice()">ذخیره اعلان</button><p id="noticeMsg" class="small"></p>
+   </div>
+   <div class="card" style="margin-top: 20px;">
+     <h3>آپلود عکس به گالری</h3>
+     <div class="field"><label>انتخاب عکس</label><input type="file" id="imageFile" accept="image/*"></div>
+     <button onclick="uploadImage()">آپلود عکس</button><p id="imageMsg" class="small"></p>
+   </div>
+ </div>
+
+ <div id="adminTab-teams" class="admin-tab-content hidden">
+   <div class="card">
+     <h3>تعیین کاپیتان‌ها و چیدمان بازیکنان</h3>
+     <div class="grid">
+       <div class="field"><label>کاپیتان تیم ۱ (🟢)</label><select id="captain1Select"></select></div>
+       <div class="field"><label>کاپیتان تیم ۲ (🔴)</label><select id="captain2Select"></select></div>
+     </div>
+     <div class="grid" style="margin-top: 20px;">
+       <div class="team-box">
+         <h4>بازیکنان تیم ۱</h4>
+         <div id="team1Checkboxes" class="checkbox-grid"></div>
+       </div>
+       <div class="team-box">
+         <h4>بازیکنان تیم ۲</h4>
+         <div id="team2Checkboxes" class="checkbox-grid"></div>
+       </div>
+     </div>
+     <button onclick="saveTeams()" style="margin-top: 20px;">ذخیره چیدمان تیم‌ها</button>
+     <p id="teamMsg" class="small"></p>
+   </div>
+ </div>
+
+ <div id="adminTab-votes" class="admin-tab-content hidden">
+   <h3>نتایج رأی‌گیری بهترین بازیکن هفته</h3>
+   <div id="adminVoteResults" class="grid"></div>
+ </div>
+
+ <div id="adminTab-messages" class="admin-tab-content hidden">
+   <h3>صندوق پیام‌های اعضا (با ذکر نام فرستنده)</h3>
+   <div id="adminMessagesList" class="grid"></div>
+ </div>
+
+ <div id="adminTab-anonymous" class="admin-tab-content hidden">
+   <h3>صندوق انتقادات ناشناس</h3>
+   <p class="muted small" style="margin-bottom: 15px;">هیچ‌کس (حتی خود شما) نمی‌فهمد این پیام‌ها را چه کسی فرستاده است.</p>
+   <div id="adminAnonymousList" class="grid"></div>
+ </div>
+
+ <div id="adminTab-trash" class="admin-tab-content hidden">
+   <h3>مدیریت کری خوانی‌ها</h3>
+   <p class="muted small" style="margin-bottom: 15px;">اگر کری‌ای حاوی توهین بود، می‌توانید آن را حذف کنید.</p>
+   <div id="adminTrashList" class="grid"></div>
+ </div>
+
+ <div id="adminTab-registrations" class="admin-tab-content hidden">
+   <h3>اطلاعات ثبت‌نامی‌های جدید</h3>
+   <div class="card table-wrap">
+     <table>
+       <thead><tr><th>تاریخ</th><th>نام</th><th>نام خانوادگی</th><th>شماره تماس</th><th>نام پدر</th><th>فرستنده</th></tr></thead>
+       <tbody id="adminRegTable"><tr><td colspan="6" class="muted">هنوز ثبت‌نامی انجام نشده است.</td></tr></tbody>
+     </table>
+   </div>
+ </div>
+</section>
+
+<section id="memberPanel" class="hidden">
+ <div class="card">
+   <div class="member-row"><div><span class="pill">پنل اختصاصی عضو</span><h2 id="memberWelcome">سلام</h2></div><button class="danger" onclick="logout()">خروج</button></div>
+   
+   <div id="topScorerBanner" class="notice-board" style="background: #1b2b42; border-color: var(--gold); color: var(--gold);">
+     🌟 <span id="topScorerText"></span>
+   </div>
+
+   <div id="milestoneBanner" class="trophy-banner hidden">
+     🏆 <span id="milestoneText"></span> 🏆
+   </div>
+
+   <p class="muted" style="margin-top:15px;">آمار زیر توسط مدیر باشگاه ثبت شده است.</p>
+   <div class="grid">
+     <div class="card"><p>⚽ تعداد گل</p><div class="stat" id="myGoals">۰</div></div>
+     <div class="card"><p>🏆 تعداد برد</p><div class="stat" id="myWins">۰</div></div>
+     <div class="card"><p>📉 تعداد باخت</p><div class="stat" id="myLosses">۰</div></div>
+     <div class="card"><p>📊 نمره متریکال</p><div class="stat" id="myMetric">۰</div></div>
+   </div>
+   <p id="myNote" class="small"></p>
+
+   <div style="margin-top: 25px; border-top: 1px solid var(--line); padding-top: 15px;">
+      <h4 style="color:var(--gold2); margin-bottom:10px;">📈 نمودار پیشرفت گل‌های شما</h4>
+      <div id="myChart" class="chart-container">
+      </div>
+   </div>
+ </div>
+
+ <div class="card" style="margin-top: 20px; border-color: var(--gold);">
+    <h3>✉️ ارتباط با مدیر (با ذکر نام شما)</h3>
+    <p class="muted small">مدیر در پنل خودش اسم شما را خواهد دید.</p>
+    <div class="field"><textarea id="memberMessageInput" rows="2" placeholder="پیام خود را بنویسید..."></textarea></div>
+    <button onclick="sendMessage()">ارسال پیام</button>
+    <p id="msgStatus" class="small"></p>
+    <div id="myMessagesArea" style="margin-top: 15px;"></div>
+ </div>
+
+ <div class="card" style="margin-top: 20px; border-color: var(--red);">
+    <h3>🕵️ انتقاد ناشناس</h3>
+    <p class="muted small">هیچ‌کس نمی‌فهمد این پیام را چه کسی فرستاده است. حتی مدیر!</p>
+    <div class="field"><textarea id="anonymousInput" rows="2" placeholder="انتقاد یا نظر خود را بنویسید..."></textarea></div>
+    <button onclick="submitAnonymous()" class="danger">ارسال انتقاد</button>
+    <p id="anonStatus" class="small"></p>
+ </div>
+
+ <div class="card" style="margin-top: 20px;">
+    <h3>📝 فرم ثبت‌نام در باشگاه</h3>
+    <p class="muted small">لطفاً اطلاعات خود را وارد کنید تا در سیستم ثبت شود.</p>
+    <div class="grid">
+      <div class="field"><label>نام</label><input id="regFirstName" placeholder="نام خود را وارد کنید"></div>
+      <div class="field"><label>نام خانوادگی</label><input id="regLastName" placeholder="نام خانوادگی"></div>
+      <div class="field"><label>شماره تماس</label><input id="regPhone" placeholder="مثلاً 0912..."></div>
+      <div class="field"><label>نام پدر</label><input id="regFatherName" placeholder="نام پدر"></div>
+    </div>
+    <button onclick="submitRegistration()">ادامه و ارسال به مدیریت</button>
+    <p id="regStatus" class="small"></p>
+ </div>
+</section>
+</main>
+
+<footer><div class="footer-strong">باشگاه سانتیاگو برنابئو</div>مدیریت: نصرالله فرامرزیان · تأسیس ۱۴۰۱<br>سازنده وب‌سایت: سلمان فرامرزیان<br>راه ارتباط: 09139666618</footer>
+
+<a href="tel:09139666618" class="floating-btn">
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+  تماس با مدیر
+</a>
+
+<script>
+  const firebaseConfig = {
+    apiKey: "AIzaSyAsPzp6RYzt4nfbS53sdwb6Ot1e90u6yEs",
+    authDomain: "santiago-club.firebaseapp.com",
+    databaseURL: "https://santiago-club-default-rtdb.firebaseio.com",
+    projectId: "santiago-club",
+    storageBucket: "santiago-club.firebasestorage.app",
+    messagingSenderId: "485158453283",
+    appId: "1:485158453283:web:e95cf10ef65c78d821b196",
+    measurementId: "G-6G547XHWX3"
+  };
+
+  firebase.initializeApp(firebaseConfig);
+  const db = firebase.database();
+  
+  const IMGBB_API_KEY = "6962d73239750863199bd9ab90a38c4e"; 
+
+  const ADMIN_CODE = "nasrollah.frm";
+  const MEMBER_CODE = "salman.bazikonan";
+  const TEAM_MATCHES_CODE = "nhamsmma"; 
+  
+  const members = ["سلمان","طاها","ابلفضل","حسنعلی","علی","محمد حسین","محمد","بهنام","حبیب","نصرالله","شایسته نیا", "حسن", "محمدرضا", "ناشناس ۱", "ناشناس ۲"];
+  
+  let stats = {}; 
+  let currentMember = null;
+  let isAdmin = false;
+  let currentNotice = "";
+  let matchesData = [];
+  let teamsData = { captain1: "", captain2: "", team1: [], team2: [] };
+  let galleryData = [];
+  let messagesData = [];
+  let anonymousData = [];
+  let trashData = [];
+  let registrationsData = [];
+  let votesData = {};
+  let teamMatchesText = ""; 
+
+  let gameSpeed = 4;
+  let gameInterval;
+  let posX = 50;
+  let dirX = 1;
+
+  function startGame() {
+      clearInterval(gameInterval);
+      gameSpeed = 4;
+      posX = 50;
+      dirX = 1;
+      const scoreEl = document.getElementById('gameScore');
+      if(scoreEl) scoreEl.textContent = "۰";
+      gameInterval = setInterval(moveBall, 20);
+  }
+
+  function moveBall() {
+      const ball = document.getElementById('movingBall');
+      if(!ball) return;
+      posX += dirX * gameSpeed;
+      const areaWidth = document.getElementById('gameArea').offsetWidth;
+      const ballWidth = 40;
+      
+      if (posX <= 0) { posX = 0; dirX = 1; }
+      if (posX >= areaWidth - ballWidth) { posX = areaWidth - ballWidth; dirX = -1; }
+      
+      ball.style.left = posX + 'px';
+  }
+
+  function scoreGoal() {
+      const scoreEl = document.getElementById('gameScore');
+      if(!scoreEl) return;
+      let score = parseInt(scoreEl.textContent.replace('۰','0').replace('۱','1').replace('۲','2').replace('۳','3').replace('۴','4').replace('۵','5').replace('۶','6').replace('۷','7').replace('۸','8').replace('۹','9')) || 0;
+      score++;
+      scoreEl.textContent = score.toLocaleString('fa-IR');
+      if (gameSpeed < 15) gameSpeed += 0.5; 
+  }
+
+  function showTeamMatchesLogin() {
+      hideAll();
+      document.getElementById("teamMatchesSection").classList.remove("hidden");
+      document.getElementById("teamCodeBox").classList.remove("hidden");
+      document.getElementById("teamContentBox").classList.add("hidden");
+      document.getElementById("teamCode").value = "";
+      document.getElementById("teamCodeMsg").textContent = "";
+  }
+
+  function verifyTeamCode() {
+      const code = document.getElementById("teamCode").value;
+      const msg = document.getElementById("teamCodeMsg");
+      
+      if(code === TEAM_MATCHES_CODE) {
+          document.getElementById("teamCodeBox").classList.add("hidden");
+          document.getElementById("teamContentBox").classList.remove("hidden");
+          
+          if(isAdmin) {
+              document.getElementById("teamAdminPanel").classList.remove("hidden");
+              document.getElementById("teamMatchesInput").value = teamMatchesText;
+          } else {
+              document.getElementById("teamAdminPanel").classList.add("hidden");
+          }
+          document.getElementById("teamMatchesDisplay").textContent = teamMatchesText || "هنوز متنی برای مسابقات ثبت نشده است.";
+      } else {
+          msg.textContent = "کد وارد شده صحیح نیست.";
+          msg.className = "error";
+      }
+  }
+
+  function saveTeamMatches() {
+      const text = document.getElementById("teamMatchesInput").value;
+      db.ref('teamMatchesText').set(text).then(() => {
+          teamMatchesText = text;
+          document.getElementById("teamMatchesDisplay").textContent = text || "هنوز متنی برای مسابقات ثبت نشده است.";
+          document.getElementById("teamSaveMsg").textContent = "متن مسابقات با موفقیت ذخیره شد.";
+          document.getElementById("teamSaveMsg").className = "success";
+      }).catch((error) => {
+          document.getElementById("teamSaveMsg").textContent = "خطا: " + error.message;
+          document.getElementById("teamSaveMsg").className = "error";
+      });
+  }
+
+  const aiTrashTalks = [
+      "تیم ما اونقدر قویه که حتی توپ هم از ترسش خودش میره تو دروازه! 😎",
+      "ما امروز اومدیم یه درس فوتبال به شما بدیم، دفترچه یادداشت آوردید؟ 📝",
+      "دروازه‌بانتون آماده‌ست؟ چون مهاجمای ما امروز قصد رحم ندارن! ⚽🔥",
+      "شما تیم نیستید، یه گروه گردشگری هستید که اشتباهی اومدید زمین! 🏕️",
+      "امروز بعد از بازی، دنبال توپ نگردید، ما توپ رو با خودمون میبریم! 🏆",
+      "به بازیکناتون بگید کفشاشون رو محکم ببندن، چون قراره کلی دنبال توپ بدویند! 🏃‍♂️💨",
+      "ما که اومدیم بازی کنیم، شما اومدید عکس یادگاری بگیرید؟ 📸😂",
+      "تیم ما یه ماشین پرسپولیس مدرنه، شماها یه الاکلنگ قدیمی! 🚗💨",
+      "به خدا راست میگم، ما امروز اومدیم پوکر بزنیم! ♠️♥️♣️♦️",
+      "بهترین بازیکنای دنیا رو داریم، شما فقط اسمشون رو دارید! 🌟"
+  ];
+
+  function generateSmartTrash() {
+      const randomIndex = Math.floor(Math.random() * aiTrashTalks.length);
+      document.getElementById("trashMsg").value = aiTrashTalks[randomIndex];
+      document.getElementById("trashStatus").textContent = "کری هوشمند تولید شد!";
+      document.getElementById("trashStatus").className = "success";
+  }
+
+  function analyzeWithAI() {
+    const status = document.getElementById("aiStatus");
+    status.textContent = "در حال آماده‌سازی گزارش...";
+    status.className = "muted";
+
+    let report = "سلام DeepSeek عزیز! من مدیر باشگاه سانتیاگو برنابئو هستم. لطفاً آمار زیر را تحلیل کن و بگو کدام تیم شانس بیشتری برای برد دارد و بهترین بازیکن ما کیست؟\n\n";
+    report += "📊 لیست آمار اعضا:\n";
+    
+    for (const [name, data] of Object.entries(stats)) {
+      report += `- ${name}: ${data.goals} گل، ${data.wins} برد، ${data.losses} باخت، نمره متریکال: ${data.metric || 0}\n`;
+    }
+    
+    if (matchesData.length > 0) {
+      report += "\n📅 نتایج مسابقات اخیر:\n";
+      matchesData.slice(0, 5).forEach(m => {
+        report += `- تاریخ ${m.date}: نتیجه ${m.result} (آقای گل: ${m.topScorer || 'نامشخص'})\n`;
+      });
+    }
+
+    navigator.clipboard.writeText(report).then(() => {
+      status.textContent = "گزارش کپی شد! در حال انتقال به DeepSeek...";
+      status.className = "success";
+      setTimeout(() => {
+        window.open("https://chat.deepseek.com", "_blank");
+        status.textContent = "لطفاً در صفحه باز شده، آمار کپی شده را Paste کنید (Ctrl+V) و اینتر بزنید.";
+      }, 1000);
+    }).catch(err => {
+      prompt("مرورگر شما اجازه کپی خودکار نداد. لطفاً این متن را کپی کنید و در DeepSeek پیست کنید:", report);
+      window.open("https://chat.deepseek.com", "_blank");
+    });
+  }
+
+  function startCountdown() {
+    function getNextTuesday() {
+        const now = new Date();
+        const target = new Date(now);
+        target.setHours(6, 15, 0, 0); 
+        const daysUntilTuesday = (2 - now.getDay() + 7) % 7;
+        target.setDate(now.getDate() + daysUntilTuesday);
+        if (now > target) target.setDate(target.getDate() + 7);
+        return target;
+    }
+    const countdownTarget = getNextTuesday();
+    setInterval(() => {
+        const now = new Date().getTime();
+        const distance = countdownTarget - now;
+        if (distance < 0) return;
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+        document.getElementById("days").textContent = days.toLocaleString('fa-IR');
+        document.getElementById("hours").textContent = hours.toLocaleString('fa-IR');
+        document.getElementById("minutes").textContent = minutes.toLocaleString('fa-IR');
+        document.getElementById("seconds").textContent = seconds.toLocaleString('fa-IR');
+    }, 1000);
+  }
+
+  function loadAllData() {
+    db.ref('/').once('value').then((snapshot) => {
+      if (snapshot.exists()) {
+        const data = snapshot.val();
+        
+        if(data.clubStats) stats = data.clubStats;
+        members.forEach(n => { 
+          if(!stats[n]) stats[n] = { goals: 0, wins: 0, losses: 0, metric: 0, note: "", tuitionPaid: false }; 
+          if(stats[n].metric === undefined) stats[n].metric = 0;
+          if(stats[n].tuitionPaid === undefined) stats[n].tuitionPaid = false;
+        });
+
+        if(data.notice) { currentNotice = data.notice; document.getElementById("publicNoticeText").textContent = currentNotice; document.getElementById("publicNotice").classList.remove("hidden"); }
+        if(data.teams) { teamsData = data.teams; if(!teamsData.team1) teamsData.team1 = []; if(!teamsData.team2) teamsData.team2 = []; updatePublicTeamsUI(); }
+        if(data.matches) { matchesData = Object.values(data.matches); renderMatchesTable(); }
+        if(data.gallery) { galleryData = Object.values(data.gallery); renderGallery(); }
+        if(data.messages) { messagesData = Object.keys(data.messages).map(key => ({ id: key, ...data.messages[key] })); } else { messagesData = []; }
+        if(data.anonymous) { anonymousData = Object.keys(data.anonymous).map(key => ({ id: key, ...data.anonymous[key] })); } else { anonymousData = []; }
+        if(data.trash) { trashData = Object.keys(data.trash).map(key => ({ id: key, ...data.trash[key] })); renderPublicTrashTalk(); } else { trashData = []; }
+        if(data.registrations) { registrationsData = Object.values(data.registrations); } else { registrationsData = []; }
+        if(data.votes) { votesData = data.votes; renderVoteResults(); } else { votesData = {}; renderVoteResults(); }
+        if(data.teamMatchesText) { teamMatchesText = data.teamMatchesText; } else { teamMatchesText = ""; }
+
+      } else {
+        db.ref('clubStats').set(stats);
+      }
+    }).catch((error) => {
+      console.error("Firebase Load Error:", error);
+    });
+  }
+
+  function fa(n) { return Number(n || 0).toLocaleString("fa-IR"); }
+  
+  function hideAll() { 
+      ["home","login","adminPanel","memberPanel","teamMatchesSection"].forEach(id => document.getElementById(id).classList.add("hidden")); 
+      clearInterval(gameInterval); 
+  }
+  
+  function showHome() { 
+      hideAll(); 
+      document.getElementById("home").classList.remove("hidden"); 
+      loadAllData(); 
+      startGame(); 
+  }
+  
+  function showLogin(type) {
+    hideAll();
+    document.getElementById("login").classList.remove("hidden");
+    document.getElementById("loginCode").value = "";
+    document.getElementById("loginMsg").textContent = "";
+    document.getElementById("loginTitle").textContent = type === "admin" ? "ورود مدیر باشگاه" : "ورود اعضای باشگاه";
+    document.getElementById("memberChoose").classList.toggle("hidden", type !== "member");
+    document.getElementById("login").dataset.type = type;
+    if (type === "member") {
+      document.getElementById("memberName").innerHTML = members.map(n => `<option>${n}</option>`).join("");
+    }
+  }
+
+  function login() {
+    const code = document.getElementById("loginCode").value;
+    const type = document.getElementById("login").dataset.type;
+    const msg = document.getElementById("loginMsg");
+
+    if (type === "admin" && code === ADMIN_CODE) {
+      isAdmin = true;
+      loadAllData(); 
+      hideAll();
+      document.getElementById("adminPanel").classList.remove("hidden");
+      switchAdminTab('stats');
+      return;
+    }
+    if (type === "member" && code === MEMBER_CODE) {
+      isAdmin = false;
+      loadAllData();
+      currentMember = document.getElementById("memberName").value;
+      showMember();
+      return;
+    }
+    msg.textContent = "کد ورود صحیح نیست.";
+    msg.className = "error";
+  }
+
+  function switchAdminTab(tab) {
+    document.querySelectorAll('.admin-tab-content').forEach(el => el.classList.add('hidden'));
+    document.querySelectorAll('.tabs button').forEach(el => el.classList.remove('active'));
+    document.getElementById(`adminTab-${tab}`).classList.remove('hidden');
+    document.getElementById(`tab-${tab}`).classList.add('active');
+
+    if(tab === 'stats') fillAdminStats();
+    if(tab === 'media') { document.getElementById('adminNoticeInput').value = currentNotice; }
+    if(tab === 'teams') fillTeamsTab(); 
+    if(tab === 'votes') renderAdminVoteResults();
+    if(tab === 'messages') renderAdminMessages();
+    if(tab === 'anonymous') renderAdminAnonymous();
+    if(tab === 'trash') renderAdminTrashTalk();
+    if(tab === 'registrations') renderAdminRegistrations();
+  }
+
+  function populateVoteSelect() {
+    const select = document.getElementById("votePlayerSelect");
+    select.innerHTML = members.map(n => `<option value="${n}">${n}</option>`).join("");
+  }
+
+  function submitVote() {
+    const player = document.getElementById("votePlayerSelect").value;
+    const status = document.getElementById("voteStatus");
+    
+    status.textContent = "در حال ثبت..."; status.className = "muted";
+    
+    let currentVotes = votesData[player] || 0;
+    currentVotes++;
+    
+    db.ref('votes/' + player).set(currentVotes).then(() => {
+      votesData[player] = currentVotes;
+      status.textContent = "رأی شما با موفقیت ثبت شد!"; status.className = "success";
+      renderVoteResults();
+    }).catch((error) => {
+      status.textContent = "خطا: " + error.message; status.className = "error";
+    });
+  }
+
+  function renderVoteResults() {
+    const container = document.getElementById("voteResults");
+    if(!votesData || Object.keys(votesData).length === 0) { container.innerHTML = "<p class='muted'>هنوز رأیی ثبت نشده است.</p>"; return; }
+    
+    const sortedVotes = Object.keys(votesData).map(name => ({ name, votes: votesData[name] })).sort((a,b) => b.votes - a.votes);
+    
+    container.innerHTML = sortedVotes.map((v, index) => {
+      if(v.votes === 0) return '';
+      let medal = '';
+      if(index === 0) medal = '🥇';
+      else if(index === 1) medal = '🥈';
+      else if(index === 2) medal = '🥉';
+      
+      return `<div style="display:flex; justify-content:space-between; padding:5px 0; border-bottom:1px solid #1a2940; font-size:14px;">
+        <span>${medal} ${v.name}</span>
+        <span style="color:var(--gold); font-weight:bold;">${fa(v.votes)} رأی</span>
+      </div>`;
+    }).join("");
+  }
+
+  function renderAdminVoteResults() {
+    const container = document.getElementById("adminVoteResults");
+    if(!votesData || Object.keys(votesData).length === 0) { container.innerHTML = "<p class='muted'>هنوز رأیی ثبت نشده است.</p>"; return; }
+    
+    const sortedVotes = Object.keys(votesData).map(name => ({ name, votes: votesData[name] })).sort((a,b) => b.votes - a.votes);
+    
+    container.innerHTML = sortedVotes.map((v, index) => {
+      if(v.votes === 0) return '';
+      let medal = index === 0 ? '🥇' : index === 1 ? '🥈' : index === 2 ? '🥉' : '';
+      return `
+      <div class="card" style="background:#0b1525; display:flex; justify-content:space-between; align-items:center;">
+        <span style="font-size:16px; font-weight:bold; color:var(--gold);">${medal} ${v.name}</span>
+        <span style="font-size:18px; font-weight:900;">${fa(v.votes)} <span style="font-size:12px; color:var(--muted);">رأی</span></span>
+      </div>`;
+    }).join("");
+  }
+
+  function renderMemberChart() {
+    const container = document.getElementById("myChart");
+    let myGoalsHistory = [];
+    let sortedMatches = [...matchesData].sort((a,b) => String(a.date).localeCompare(String(b.date)));
+    
+    sortedMatches.forEach(m => {
+      if(m.topScorer === currentMember) {
+        myGoalsHistory.push({ label: m.date, value: 1 }); 
+      }
+    });
+
+    if(myGoalsHistory.length === 0) {
+      container.innerHTML = "<p class='muted' style='font-size:12px;'>شما هنوز در مسابقات ثبت‌شده آقای گل نشده‌اید.</p>";
+      return;
+    }
+
+    const maxVal = Math.max(...myGoalsHistory.map(h => h.value));
+
+    container.innerHTML = myGoalsHistory.map(h => {
+      const heightPercent = (h.value / maxVal) * 100;
+      return `
+        <div style="flex:1; display:flex; flex-direction:column; align-items:center; height:100%;">
+          <div class="chart-bar" style="height:${heightPercent}%; width:100%;"><span>${h.value}</span></div>
+          <div class="chart-label">${h.label}</div>
+        </div>
+      `;
+    }).join("");
+  }
+
+  function submitTrashTalk() {
+    const name = document.getElementById("trashName").value.trim();
+    const msg = document.getElementById("trashMsg").value.trim();
+    const status = document.getElementById("trashStatus");
+
+    if(!name || !msg) { status.textContent = "لطفاً هم اسم و هم متن کری را وارد کنید."; status.className = "error"; return; }
+
+    status.textContent = "در حال ارسال..."; status.className = "muted";
+
+    db.ref('trash').push({ name: name, text: msg, timestamp: Date.now() }).then(() => {
+      status.textContent = "کری شما با موفقیت ثبت شد!"; status.className = "success";
+      document.getElementById("trashName").value = ""; document.getElementById("trashMsg").value = "";
+      loadAllData();
+    }).catch((error) => { status.textContent = "خطا: " + error.message; status.className = "error"; });
+  }
+
+  function renderPublicTrashTalk() {
+    const container = document.getElementById("publicTrashList");
+    if(trashData.length === 0) { container.innerHTML = `<p class="muted">هنوز کری‌ای ثبت نشده است.</p>`; return; }
+    trashData.sort((a,b) => b.timestamp - a.timestamp);
+    const recentTrash = trashData.slice(0, 10);
+    container.innerHTML = recentTrash.map(t => `<div class="trash-card"><b>${t.name}</b><p>${t.text}</p></div>`).join("");
+  }
+
+  function renderAdminTrashTalk() {
+    const container = document.getElementById("adminTrashList");
+    if(trashData.length === 0) { container.innerHTML = "<p class='muted'>هیچ کری‌ای ثبت نشده است.</p>"; return; }
+    trashData.sort((a,b) => b.timestamp - a.timestamp);
+    container.innerHTML = trashData.map(t => `
+      <div class="card" style="background: #0b1525;">
+        <p style="margin:0 0 5px; font-weight:bold; color:var(--gold);">${t.name}</p>
+        <p style="margin:0 0 10px; font-size:14px;">${t.text}</p>
+        <button onclick="deleteTrash('${t.id}')" class="danger" style="font-size: 12px; padding: 6px 12px;">حذف این کری</button>
+      </div>
+    `).join("");
+  }
+
+  function deleteTrash(id) {
+    if(confirm("آیا مطمئنی می‌خواهی این کری را حذف کنی؟")) {
+      db.ref('trash/' + id).remove().then(() => { loadAllData(); renderAdminTrashTalk(); });
+    }
+  }
+
+  function submitAnonymous() {
+    const text = document.getElementById("anonymousInput").value.trim();
+    const status = document.getElementById("anonStatus");
+    if(!text) { status.textContent = "لطفاً متن انتقاد را بنویسید."; status.className = "error"; return; }
+    status.textContent = "در حال ارسال..."; status.className = "muted";
+    
+    db.ref('anonymous').push({ text: text, timestamp: Date.now() }).then(() => {
+      status.textContent = "انتقاد شما با موفقیت و بدون ذکر نام ارسال شد."; status.className = "success";
+      document.getElementById("anonymousInput").value = "";
+      loadAllData();
+    }).catch((error) => { status.textContent = "خطا: " + error.message; status.className = "error"; });
+  }
+
+  function renderAdminAnonymous() {
+    const container = document.getElementById("adminAnonymousList");
+    if(anonymousData.length === 0) { container.innerHTML = "<p class='muted'>هیچ انتقادی ثبت نشده است.</p>"; return; }
+    anonymousData.sort((a,b) => b.timestamp - a.timestamp);
+    container.innerHTML = anonymousData.map(a => `
+      <div class="card" style="background: #0b1525; border-right: 4px solid var(--red);">
+        <p style="margin:0 0 10px; font-size:14px;">${a.text}</p>
+        <button onclick="deleteAnonymous('${a.id}')" style="font-size: 12px; padding: 6px 12px; background:#26364d; color:white;">حذف</button>
+      </div>
+    `).join("");
+  }
+
+  function deleteAnonymous(id) {
+    if(confirm("حذف شود؟")) { db.ref('anonymous/' + id).remove().then(() => { loadAllData(); renderAdminAnonymous(); }); }
+  }
+
+  function fillAdminStats() {
+    document.getElementById("editMember").innerHTML = members.map(n => `<option>${n}</option>`).join("");
+    document.getElementById("editMember").onchange = loadEditStats;
+    loadEditStats(); renderAdminTable();
+  }
+
+  function renderAdminTable() {
+    document.getElementById("adminTable").innerHTML = members.map(n => {
+      const tIcon = stats[n].tuitionPaid ? '✅' : '❌';
+      return `<tr><td>${n}</td><td>${fa(stats[n].goals)}</td><td>${fa(stats[n].wins)}</td><td>${fa(stats[n].losses)}</td><td>${fa(stats[n].metric)}</td><td>${tIcon}</td></tr>`;
+    }).join("");
+  }
+
+  function loadEditStats() {
+    const s = stats[document.getElementById("editMember").value];
+    document.getElementById("editGoals").value = s.goals; document.getElementById("editWins").value = s.wins;
+    document.getElementById("editLosses").value = s.losses; document.getElementById("editMetric").value = s.metric;
+    document.getElementById("editTuition").checked = s.tuitionPaid || false; document.getElementById("editNote").value = s.note || "";
+  }
+
+  function saveStats() {
+    const n = document.getElementById("editMember").value;
+    const g = Number(document.getElementById("editGoals").value) || 0; const w = Number(document.getElementById("editWins").value) || 0;
+    const l = Number(document.getElementById("editLosses").value) || 0; const m = Number(document.getElementById("editMetric").value) || 0;
+    const t = document.getElementById("editTuition").checked;
+    if ([g,w,l,m].some(v => v < 0)) { document.getElementById("saveMsg").textContent = "اعداد نمی‌توانند منفی باشند."; document.getElementById("saveMsg").className="error"; return; }
+    stats[n] = { goals: g, wins: w, losses: l, metric: m, tuitionPaid: t, note: document.getElementById("editNote").value.trim() };
+    
+    db.ref('clubStats').set(stats).then(() => {
+      renderAdminTable();
+      document.getElementById("saveMsg").textContent = "اطلاعات با موفقیت ذخیره شد."; document.getElementById("saveMsg").className = "success";
+    }).catch((error) => { 
+      document.getElementById("saveMsg").textContent = "خطا: " + error.message; 
+      document.getElementById("saveMsg").className = "error"; 
+    });
+  }
+
+  function fillTeamsTab() {
+    const cap1Select = document.getElementById("captain1Select"); const cap2Select = document.getElementById("captain2Select");
+    const memberOptions = members.map(n => `<option value="${n}">${n}</option>`).join("");
+    cap1Select.innerHTML = `<option value="">-- بدون کاپیتان --</option>` + memberOptions;
+    cap2Select.innerHTML = `<option value="">-- بدون کاپیتان --</option>` + memberOptions;
+    if(teamsData.captain1) cap1Select.value = teamsData.captain1; if(teamsData.captain2) cap2Select.value = teamsData.captain2;
+    const t1Boxes = document.getElementById("team1Checkboxes"); const t2Boxes = document.getElementById("team2Checkboxes");
+    t1Boxes.innerHTML = members.map(m => `<div class="checbox-field" style="margin-top:0;"><input type="checkbox" id="t1_${m}" value="${m}" ${teamsData.team1.includes(m) ? 'checked' : ''}><label for="t1_${m}">${m}</label></div>`).join("");
+    t2Boxes.innerHTML = members.map(m => `<div class="checbox-field" style="margin-top:0;"><input type="checkbox" id="t2_${m}" value="${m}" ${teamsData.team2.includes(m) ? 'checked' : ''}><label for="t2_${m}">${m}</label></div>`).join("");
+  }
+
+  function saveTeams() {
+    const cap1 = document.getElementById("captain1Select").value; const cap2 = document.getElementById("captain2Select").value;
+    const t1Members = members.filter(m => document.getElementById(`t1_${m}`).checked); const t2Members = members.filter(m => document.getElementById(`t2_${m}`).checked);
+    
+    db.ref('teams').set({ captain1: cap1, captain2: cap2, team1: t1Members, team2: t2Members }).then(() => {
+      teamsData = { captain1: cap1, captain2: cap2, team1: t1Members, team2: t2Members };
+      updatePublicTeamsUI(); document.getElementById("teamMsg").textContent = "چیدمان تیم‌ها با موفقیت ذخیره شد."; document.getElementById("teamMsg").className = "success";
+    }).catch((error) => { document.getElementById("teamMsg").textContent = "خطا: " + error.message; document.getElementById("teamMsg").className = "error"; });
+  }
+
+  function updatePublicTeamsUI() {
+    document.getElementById("publicCaptain1").textContent = teamsData.captain1 || "تعیین نشده";
+    document.getElementById("publicCaptain2").textContent = teamsData.captain2 || "تعیین نشده";
+    document.getElementById("publicTeam1List").innerHTML = teamsData.team1.length > 0 ? teamsData.team1.map(m => `• ${m}`).join("<br>") : "هنوز بازیکنی انتخاب نشده است.";
+    document.getElementById("publicTeam2List").innerHTML = teamsData.team2.length > 0 ? teamsData.team2.map(m => `• ${m}`).join("<br>") : "هنوز بازیکنی انتخاب نشده است.";
+  }
+
+  function saveMatch() {
+    const date = document.getElementById("matchDate").value.trim(); const result = document.getElementById("matchResult").value.trim();
+    const topScorer = document.getElementById("matchTopScorer").value.trim(); const captain = document.getElementById("matchWinningCaptain").value.trim();
+    if(!date || !result) { document.getElementById("matchMsg").textContent = "تاریخ و نتیجه الزامی است."; document.getElementById("matchMsg").className="error"; return; }
+    
+    db.ref('matches/' + Date.now()).set({ date, result, topScorer, captain }).then(() => {
+      document.getElementById("matchMsg").textContent = "مسابقه ثبت شد."; document.getElementById("matchMsg").className = "success";
+      document.getElementById("matchDate").value = ""; document.getElementById("matchResult").value = ""; document.getElementById("matchTopScorer").value = ""; document.getElementById("matchWinningCaptain").value = "";
+      loadAllData();
+    }).catch((error) => { document.getElementById("matchMsg").textContent = "خطا: " + error.message; document.getElementById("matchMsg").className = "error"; });
+  }
+
+  function renderMatchesTable() {
+    const tbody = document.getElementById("publicMatchesTable");
+    if(matchesData.length === 0) { tbody.innerHTML = `<tr><td colspan="4" class="muted">هنوز نتیجه‌ای ثبت نشده است.</td></tr>`; return; }
+    matchesData.sort((a,b) => String(b.date).localeCompare(String(a.date)));
+    tbody.innerHTML = matchesData.map(m => `<tr><td>${m.date}</td><td><b>${m.result}</b></td><td>${m.topScorer || '-'}</td><td>${m.captain || '-'}</td></tr>`).join("");
+  }
+
+  function saveNotice() {
+    const text = document.getElementById("adminNoticeInput").value;
+    db.ref('notice').set(text).then(() => {
+      currentNotice = text;
+      document.getElementById("publicNoticeText").textContent = text;
+      if(text) document.getElementById("publicNotice").classList.remove("hidden"); else document.getElementById("publicNotice").classList.add("hidden");
+      document.getElementById("noticeMsg").textContent = "اعلان ذخیره شد."; document.getElementById("noticeMsg").className = "success";
+    }).catch((error) => { document.getElementById("noticeMsg").textContent = "خطا: " + error.message; document.getElementById("noticeMsg").className = "error"; });
+  }
+
+  function uploadImage() {
+    const file = document.getElementById("imageFile").files[0];
+    if(!file) { document.getElementById("imageMsg").textContent = "لطفا یک عکس انتخاب کنید."; return; }
+    
+    document.getElementById("imageMsg").textContent = "در حال آپلود به سرور...";
+    document.getElementById("imageMsg").className = "muted";
+    
+    const formData = new FormData();
+    formData.append("image", file);
+    
+    fetch(`https://api.imgbb.com/1/upload?key=${IMGBB_API_KEY}`, {
+      method: "POST",
+      body: formData
+    }).then(res => res.json()).then(result => {
+      if(result.success) {
+        const imageUrl = result.data.url;
+        db.ref('gallery/' + Date.now()).set(imageUrl).then(() => {
+          document.getElementById("imageMsg").textContent = "عکس با موفقیت آپلود شد.";
+          document.getElementById("imageMsg").className = "success";
+          document.getElementById("imageFile").value = "";
+          loadAllData();
+        });
+      } else {
+        document.getElementById("imageMsg").textContent = "خطا: کلید API نامعتبر است.";
+        document.getElementById("imageMsg").className = "error";
+      }
+    }).catch(e => {
+      console.error(e);
+      document.getElementById("imageMsg").textContent = "خطا در آپلود عکس. اینترنت را چک کنید.";
+      document.getElementById("imageMsg").className = "error";
+    });
+  }
+
+  function renderGallery() {
+    const container = document.getElementById("publicGallery");
+    if(galleryData.length === 0) { container.innerHTML = `<p class="muted">هنوز عکسی آپلود نشده است.</p>`; return; }
+    container.innerHTML = galleryData.map(url => `<img src="${url}" alt="عکس" onclick="window.open('${url}', '_blank')">`).join("");
+  }
+
+  function sendMessage() {
+    const text = document.getElementById("memberMessageInput").value.trim(); if(!text) return;
+    
+    db.ref('messages').push({ sender: currentMember, text: text, reply: "", timestamp: Date.now() }).then(() => {
+      document.getElementById("memberMessageInput").value = ""; document.getElementById("msgStatus").textContent = "پیام شما ارسال شد."; document.getElementById("msgStatus").className = "success";
+      loadAllData(); renderMemberMessages();
+    }).catch((error) => { document.getElementById("msgStatus").textContent = "خطا: " + error.message; document.getElementById("msgStatus").className = "error"; });
+  }
+
+  function renderMemberMessages() {
+    const container = document.getElementById("myMessagesArea");
+    const myMsgs = messagesData.filter(m => m.sender === currentMember).sort((a,b) => b.timestamp - a.timestamp);
+    if(myMsgs.length === 0) { container.innerHTML = ""; return; }
+    container.innerHTML = myMsgs.map(m => `
+      <div style="background: #0b1525; border: 1px solid var(--line); padding: 10px; border-radius: 10px; margin-bottom: 10px;">
+        <p style="margin:0 0 5px; font-size: 13px; color: var(--muted);">پیام شما: ${m.text}</p>
+        ${m.reply ? `<p style="margin:0; font-size: 13px; color: var(--green); border-top: 1px dashed var(--line); padding-top: 5px;">پاسخ مدیر: ${m.reply}</p>` : `<p style="margin:0; font-size: 12px; color: #ffb84d;">در انتظار پاسخ...</p>`}
+      </div>
+    `).join("");
+  }
+
+  function renderAdminMessages() {
+    const container = document.getElementById("adminMessagesList");
+    if(messagesData.length === 0) { container.innerHTML = "<p class='muted'>هیچ پیامی وجود ندارد.</p>"; return; }
+    messagesData.sort((a,b) => b.timestamp - a.timestamp);
+    container.innerHTML = messagesData.map(m => `
+      <div class="card" style="background: #0b1525;">
+        <p style="margin:0 0 5px; font-weight:bold; color:var(--gold);">فرستنده: ${m.sender}</p>
+        <p style="margin:0 0 10px; font-size:14px;">${m.text}</p>
+        ${m.reply ? `<p style="margin:0 0 10px; font-size:13px; color:var(--green);">پاسخ داده شده: ${m.reply}</p>` : ''}
+        <div class="field" style="margin-top:10px;"><input type="text" id="reply_${m.id}" placeholder="پاسخ خود را بنویسید..." value="${m.reply || ''}"></div>
+        <button onclick="replyMessage('${m.id}')" style="font-size: 12px; padding: 6px 12px;">ثبت پاسخ</button>
+      </div>
+    `).join("");
+  }
+
+  function replyMessage(msgId) {
+    const replyText = document.getElementById(`reply_${msgId}`).value.trim(); if(!replyText) return;
+    db.ref('messages/' + msgId).update({ reply: replyText }).then(() => { loadAllData(); renderAdminMessages(); alert("پاسخ ارسال شد."); }).catch((error) => alert("خطا: " + error.message));
+  }
+
+  function submitRegistration() {
+    const fName = document.getElementById("regFirstName").value.trim(); const lName = document.getElementById("regLastName").value.trim();
+    const phone = document.getElementById("regPhone").value.trim(); const father = document.getElementById("regFatherName").value.trim();
+    const status = document.getElementById("regStatus");
+    if(!fName || !lName || !phone || !father) { status.textContent = "لطفاً تمامی فیلدها را پر کنید."; status.className = "error"; return; }
+    status.textContent = "در حال ارسال..."; status.className = "muted";
+    
+    const dateStr = new Date().toLocaleDateString('fa-IR');
+    db.ref('registrations').push({ firstName: fName, lastName: lName, phone: phone, fatherName: father, date: dateStr, submitter: currentMember }).then(() => {
+      status.textContent = "اطلاعات شما با موفقیت ثبت شد و برای مدیریت ارسال گردید."; status.className = "success";
+      document.getElementById("regFirstName").value = ""; document.getElementById("regLastName").value = ""; document.getElementById("regPhone").value = ""; document.getElementById("regFatherName").value = "";
+      loadAllData();
+    }).catch((error) => { status.textContent = "خطا: " + error.message; status.className = "error"; });
+  }
+
+  function renderAdminRegistrations() {
+    const tbody = document.getElementById("adminRegTable");
+    if(registrationsData.length === 0) { tbody.innerHTML = "<tr><td colspan='6' class='muted'>هنوز ثبت‌نامی انجام نشده است.</td></tr>"; return; }
+    registrationsData.sort((a,b) => String(b.date).localeCompare(String(a.date)));
+    tbody.innerHTML = registrationsData.map(r => `<tr><td>${r.date}</td><td>${r.firstName}</td><td>${r.lastName}</td><td>${r.phone}</td><td>${r.fatherName}</td><td>${r.submitter}</td></tr>`).join("");
+  }
+
+  function showMember() {
+    hideAll(); document.getElementById("memberPanel").classList.remove("hidden");
+    const s = stats[currentMember] || { goals: 0, wins: 0, losses: 0, metric: 0, note: "" };
+    document.getElementById("memberWelcome").textContent = "خوش آمدی، " + currentMember + "!";
+    document.getElementById("myGoals").textContent = fa(s.goals); document.getElementById("myWins").textContent = fa(s.wins);
+    document.getElementById("myLosses").textContent = fa(s.losses); document.getElementById("myMetric").textContent = fa(s.metric);
+    document.getElementById("myNote").textContent = s.note ? "یادداشت مدیر: " + s.note : "";
+    
+    let topScorer = ""; let maxGoals = -1;
+    for (const [name, data] of Object.entries(stats)) { if ((data.goals || 0) > maxGoals) { maxGoals = data.goals; topScorer = name; } }
+    document.getElementById("topScorerText").textContent = `آقای گل باشگاه: ${topScorer} با ${fa(maxGoals)} گل`;
+    document.getElementById("topScorerBanner").classList.remove("hidden");
+    
+    const milestoneBanner = document.getElementById("milestoneBanner");
+    if (s.goals >= 20 && s.goals % 20 === 0) { 
+      document.getElementById("milestoneText").textContent = `تبریک! شما به رکورد ${fa(s.goals)} گل رسیدید و جام ویژه دریافت کردید!`; 
+      milestoneBanner.classList.remove("hidden"); 
+    } else { 
+      milestoneBanner.classList.add("hidden"); 
+    }
+    
+    renderMemberMessages();
+    renderMemberChart(); 
+  }
+
+  function logout() { 
+    currentMember = null; 
+    isAdmin = false; 
+    showHome(); 
+  }
+
+  startCountdown();
+  populateVoteSelect();
+  showHome(); 
+  loadAllData(); 
+</script>
+</body></html>
